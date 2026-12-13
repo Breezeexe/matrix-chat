@@ -1,0 +1,4 @@
+chat.sqlite3*
+*.pem
+.venv/
+__pycache__/

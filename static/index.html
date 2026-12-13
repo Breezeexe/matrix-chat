@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Контур / локальный чат</title><link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/chat.js"></script></head>
+<body><main>
+<header><div class="brand"><b>▥</b> КОНТУР</div><small>ЛОКАЛЬНАЯ СЕТЬ / 01</small></header>
+<section id="entrance">
+<p class="tag">КАНАЛ 01</p><h1>Закрытая комната<span>_</span></h1>
+<p>Войдите под своей учётной записью. Ключ комнаты остаётся в этой вкладке.</p>
+<form id="login"><label>Логин<input id="name" autocomplete="username" required placeholder="user1"></label>
+<label>Пароль<input id="password" type="password" autocomplete="current-password" required></label>
+<button>Войти →</button></form>
+<form id="unlock" hidden><label>Ключ комнаты<input id="secret" type="password" autocomplete="off" required placeholder="Ключ от организатора"></label>
+<button>Открыть чат →</button></form>
+<details id="setup" hidden><summary>Я создаю новую комнату</summary>
+<p>Только для первого входа в пустую комнату. Передайте этот ключ участникам лично, не через чат.</p>
+<button id="generate" class="quiet">Создать ключ</button><output id="newkey"></output></details>
+</section>
+<section id="room" hidden><div class="top"><div><p class="tag">КАНАЛ 01</p><h1>Общая комната</h1></div><button id="leave" class="quiet">Выйти</button></div>
+<p id="who"></p><ol id="feed" aria-label="История сообщений"></ol>
+<form id="compose"><label class="sr" for="draft">Сообщение</label><input id="draft" maxlength="2000" autocomplete="off" placeholder="Написать сообщение…" required><button>Отправить</button></form></section>
+<p id="status" role="status"></p><footer>КОНТУР &nbsp;/&nbsp; УЧЕБНЫЙ ЧАТ <span>AES-256-GCM</span></footer>
+</main></body></html>

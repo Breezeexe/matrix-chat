@@ -1,0 +1,14 @@
+:root{color-scheme:dark;--green:#84ff95;--line:#294136}*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#090e0b;color:#e3f2e7;font:16px/1.5 system-ui,sans-serif}
+main{width:min(720px,94%);margin:clamp(16px,7vh,80px) auto;background:#0e1611;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+header,footer,.top,#compose{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{padding:18px 5%;font:12px monospace;color:#a6bcaa;border-bottom:1px solid var(--line)}
+.brand{font:bold 20px monospace;letter-spacing:2px;color:#edfff0}.brand b,h1 span,.tag,summary,output{color:var(--green)}
+section{padding:24px 5% 10px}.tag{font:bold 12px monospace;letter-spacing:2px;margin:0 0 8px}h1{font-size:clamp(26px,5vw,39px);line-height:1.15;margin:0}
+p,label{color:#b4c8b9}label{display:grid;gap:5px;margin:14px 0;font-size:14px}
+input,button{font:inherit;border-radius:6px;padding:11px 14px}input{width:100%;background:#090e0b;border:1px solid #45604d;color:white}input:focus-visible,button:focus-visible{outline:2px solid var(--green)}
+button{cursor:pointer;background:var(--green);border:0;color:#09280f;font-weight:650}button:disabled{opacity:.55}.quiet{background:transparent;color:var(--green);border:1px solid var(--line)}
+details{margin-top:20px}summary{cursor:pointer}output{display:block;overflow-wrap:anywhere;font:15px monospace;margin-top:12px;user-select:all}
+#feed{height:clamp(180px,41vh,430px);overflow:auto;border-block:1px solid var(--line);list-style:none;padding:10px 0}
+#feed:empty:after{content:"Пока тихо. Напишите первое сообщение.";color:#a6bcaa}li{margin:7px 0;padding:8px 12px;background:#17241b;border-radius:6px;width:fit-content;max-width:90%;overflow-wrap:anywhere;white-space:pre-wrap}li.mine{margin-left:auto;background:#203d29}li b{display:block;font:12px monospace;color:var(--green);margin-bottom:3px}
+#draft{min-width:0}#status{margin:0;padding:4px 5% 12px;color:#ffc58c;font-size:14px}footer{border:0;border-top:1px solid var(--line)}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
